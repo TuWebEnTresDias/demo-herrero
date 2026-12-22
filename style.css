@@ -33,3 +33,21 @@ main>section h2{margin-block:13px 24px}.services,.gallery{gap:13px}.services art
 main>.contact{padding-block:65px 68px;gap:24px}.contact h2{margin:12px auto 15px}.contact #cta-movil{min-height:52px;justify-content:center;margin:0}.contact #estado{margin-top:13px}footer{padding-block:31px}}
 
 @media(min-width:751px){.intro h1{font-size:clamp(42px,5.8vw,103px)}}
+
+/* Formulario de escritorio: jerarquía, contraste y controles propios. */
+@media(min-width:751px){
+.contact #consulta{width:100%;padding:clamp(25px,3.8vw,48px);border:1px solid #42494c;border-radius:16px;background:linear-gradient(145deg,#252a2c,#17191a 78%);box-shadow:0 18px 38px #2e160c55;color:#f0f0eb}
+#consulta .consulta-heading{padding-bottom:21px;margin-bottom:22px;border-bottom:1px solid #60686b}
+#consulta .consulta-heading small{color:#ffab70;font-size:.73rem}
+#consulta .consulta-heading h3{margin:8px 0 9px;font-size:clamp(26px,3vw,34px);line-height:1.07;letter-spacing:-.045em}
+#consulta .consulta-heading p{max-width:45ch;color:#d0d5d5;font-size:.9rem;line-height:1.55}
+.contact #consulta label{font-size:.92rem;letter-spacing:.005em;font-weight:750;color:#f7f6ef;margin:18px 0 7px}
+.contact #consulta select,.contact #consulta textarea{width:100%;max-width:none;background-color:#151819;border:1px solid #747e81;border-radius:8px;color:#f2f2ee;padding:12px 14px;line-height:1.45;font-size:1rem}
+.contact #consulta select{min-height:50px;appearance:none;padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='m3 6 5 5 5-5' stroke='%23ffab70' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center}
+.contact #consulta textarea{min-height:96px;resize:vertical}
+.contact #consulta textarea::placeholder{color:#bdc4c5}
+.contact #consulta select:hover,.contact #consulta textarea:hover{border-color:#ffab70}
+.contact #consulta select:focus-visible,.contact #consulta textarea:focus-visible,.contact #consulta button:focus-visible{outline:2px solid #ffc295;outline-offset:3px}
+.contact #consulta button{width:100%;min-height:54px;display:flex;align-items:center;justify-content:center;gap:12px;margin:24px 0 0;padding:12px 16px;border-radius:8px;letter-spacing:.015em;background:#ff7d26;color:#151515}
+.contact #consulta button span{font-size:1.12em}.contact #consulta button:hover{background:#ffab70}
+}
